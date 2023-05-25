@@ -19,6 +19,12 @@ Using GitHub actions to run and enable my npm workflow. It is using [reusable-wo
 | `latest` | Released build.                                                               | GitHub's defaults |
 | `next`   | Maybe unstable builds. Builded when a commit is pushed to the default branch. | GitHub's defaults |
 
+### General
+
+| Name                                  | Value  |
+| ------------------------------------- | ------ |
+| `Automatically delete head branches ` | `true` |
+
 ### Branch protection rules
 
 #### `main`
